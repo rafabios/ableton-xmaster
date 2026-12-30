@@ -4,7 +4,7 @@ Master automático para usar no Ableton (VST3) ou como aplicativo no Windows. El
 
 ![XMaster](site/assets/tela.png)
 
-**[Página e downloads](https://rafabios.github.io/ableton-xmaster/)** · [Todas as versões](https://github.com/rafabios/ableton-xmaster/releases)
+**[Página e downloads](https://xmaster.vemcompy.tec.br/)** · [Todas as versões](https://github.com/rafabios/ableton-xmaster/releases)
 
 ## Instalar
 
