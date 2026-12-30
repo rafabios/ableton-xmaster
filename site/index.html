@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XMaster: master automático para Ableton</title>
+<meta name="description" content="VST3 e aplicativo grátis que ouve o drop, monta o master e mostra o que mudou. Código aberto, para Windows.">
+<meta property="og:title" content="XMaster: master automático para Ableton">
+<meta property="og:description" content="VST3 e aplicativo grátis que ouve o drop, monta o master e mostra o que mudou. Código aberto, para Windows.">
+<meta property="og:image" content="https://rafabios.github.io/ableton-xmaster/assets/tela.png">
+<link rel="canonical" href="https://rafabios.github.io/ableton-xmaster/">
+<link rel="icon" href="assets/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wood">
+  <header><a class="name" href="./"><img src="assets/icone.png" width="40" height="40" alt="">XMaster</a>
+    <nav><a href="#usar">Como usar</a><a href="#instalar">Instalar</a><a href="https://github.com/rafabios/ableton-xmaster">Código no GitHub</a></nav></header>
+  <main class="hero">
+    <div><h1>O master da sua música, com um botão</h1><p class="lead">O XMaster ouve o drop, ajusta EQ, dinâmica e volume para o estilo da faixa e mostra cada mudança. Use na pista Master do Ableton ou no aplicativo.</p>
+      <a class="btn" href="#instalar">Baixar grátis</a><small>Windows 10 ou 11, 64 bits. <span class="version"></span></small></div>
+    <img src="assets/tela.png" alt="Janela do XMaster com o espectro antes e depois do master, sete controles e a lista do que foi feito" fetchpriority="high">
+  </main>
+</div>
+<section class="band" id="usar"><div class="in"><h2>Toque o drop e aperte Masterizar</h2>
+  <ol class="steps"><li><h3>Coloque na pista Master</h3><p>O XMaster é o último efeito. Deixe o mix sem limiter antes dele.</p></li><li><h3>Masterize</h3><p>Escolha o estilo, toque o drop e aperte Masterizar. Ele ouve 20 segundos de som e monta o master.</p></li><li><h3>Compare e ajuste</h3><p>Alterne entre Original e Master com Mesmo volume ligado. Os sete controles mudam o resultado sem perder o alvo.</p></li></ol></div></section>
+<section class="band panel"><div class="in split"><div><h2>Você vê o que ele fez</h2><p>Cada estilo define a curva do EQ e o ponto de partida dos controles, e cada etapa aparece com o valor medido. O painel avisa quando algo passou do ponto, como clipper demais ou grave que some em mono. Estilos disponíveis:</p>
+    <ul class="styles"><li>Psy full-on</li><li>Psy progressive</li><li>Dark / forest</li><li>Hi-tech / psycore</li><li>Techno</li><li>Melodic house / techno</li><li>House / tech house</li><li>EDM / big room</li><li>Trance</li><li>Drum and bass</li><li>Dubstep / bass</li></ul></div>
+    <ul class="leds">
+        <li><b>Corte subsônico e EQ de 8 bandas</b><span>Aproxima o espectro do alvo do estilo ou de uma música de referência, com no máximo 5 dB por banda.</span></li>
+        <li><b>Grave em mono e largura</b><span>Deixa o grave no centro e controla a abertura do estéreo.</span></li>
+        <li><b>Glue e punch</b><span>Compressão leve para juntar a mix e realce dos ataques.</span></li>
+        <li><b>Clipper e limiter</b><span>Sobe o drop até o volume escolhido e segura o pico real. Teto de -0,3 dBTP para pista ou -1 para streaming.</span></li>
+    </ul></div>
+  <div class="in"><img class="shot" src="assets/tela2.png" alt="Menu de estilos do XMaster aberto, com psytrance, techno, house, EDM e bass" loading="lazy"></div></section>
+<section class="band" id="instalar"><div class="in split"><div><h2>Baixar e instalar</h2>
+    <div class="get"><a class="btn" href="https://github.com/rafabios/ableton-xmaster/releases/latest/download/XMaster-VST3-Windows-x64.zip">Baixar VST3</a><a class="btn dark" href="https://github.com/rafabios/ableton-xmaster/releases/latest/download/XMaster-App-Windows-x64.zip">Baixar aplicativo</a></div>
+    <p class="fine"><span class="version"></span> Windows 10 ou 11, 64 bits. Versão de teste. Cada pacote é compilado e testado pelo GitHub Actions a partir do código público. Veja <a href="https://github.com/rafabios/ableton-xmaster/releases">todas as versões</a>.</p>
+    <p class="fine">O pacote não tem assinatura digital. Se o Windows mostrar um aviso, confira o arquivo pelo <a href="https://github.com/rafabios/ableton-xmaster/releases/latest/download/SHA256SUMS.txt">SHA-256</a>.</p></div>
+  <ol class="inst"><li>Baixe o ZIP do VST3 e extraia.</li><li>Feche o Ableton. Copie <b>XMaster.vst3</b> para <code>C:\Program Files\Common Files\VST3</code>. O Windows pede permissão de administrador.</li><li>Abra o Ableton. Em Preferências, Plug-Ins, ligue a pasta de sistema VST3 e procure <b>Vemcompy Labs, XMaster</b>.</li><li>Coloque o XMaster como último efeito da pista Master.</li><li><b>Para usar sem o Ableton:</b> baixe o ZIP do aplicativo, extraia e abra <b>XMaster.exe</b>. Ele abre WAV, AIFF, FLAC, OGG e MP3 e exporta WAV de 24 bits.</li></ol></div></section>
+<section class="band panel"><div class="in"><h2>Bom saber</h2><dl><div><dt>Já está pronto?</dt><dd>Ainda é versão de teste. Os estilos novos têm valores estimados, então decida ouvindo e guarde uma cópia do projeto.</dd></div><div><dt>Funciona em outras DAWs?</dt><dd>É um VST3 comum, mas só foi testado no Ableton Live no Windows.</dd></div><div><dt>Tem para Mac?</dt><dd>Não há pacote para macOS.</dd></div><div><dt>Posso automatizar os controles?</dt><dd>Não é recomendado. Mudar um controle recalcula o volume do master.</dd></div><div><dt>O master fica salvo no projeto?</dt><dd>Fica. O trecho ouvido não, então, ao reabrir, masterize de novo antes de fazer ajustes finos.</dd></div></dl></div></section>
+<section class="band wood"><div class="in pair"><img src="assets/icone-par.png" width="88" height="88" alt=""><div><h2>A mix ainda não está no lugar?</h2><p>O XMixing acerta volume, EQ e espaço de cada canal antes do master.</p></div>
+  <a class="btn dark" href="https://rafabios.github.io/ableton-xmixing/">Conhecer o XMixing</a></div></section>
+<footer><div class="in"><nav><a href="https://github.com/rafabios/ableton-xmaster">Código</a><a href="https://github.com/rafabios/ableton-xmaster/issues">Relatar um problema</a><a href="https://github.com/rafabios/ableton-xmaster/blob/main/LICENSE">Licença AGPL-3.0</a></nav>
+  <p>Feito pela Vemcompy Labs. Ableton é marca da Ableton AG e VST é marca da Steinberg Media Technologies GmbH. Este projeto não tem ligação com elas.</p></div></footer>
+<script src="release.js" defer></script>
+</body>
+</html>
